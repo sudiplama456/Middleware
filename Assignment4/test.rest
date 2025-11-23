@@ -1,0 +1,18 @@
+### Upload cat image with thumbnail
+POST http://localhost:3000/api/cats
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary
+
+------WebKitFormBoundary
+Content-Disposition: form-data; name="cat"; filename="cat.jpg"
+Content-Type: image/jpeg
+
+< C:/Users/User/Desktop/Middleware/Assignment4/cat.jpg
+------WebKitFormBoundary
+Content-Disposition: form-data; name="title"
+
+Cute White and Brown Cat
+------WebKitFormBoundary
+Content-Disposition: form-data; name="user_id"
+
+1
+------WebKitFormBoundary--
